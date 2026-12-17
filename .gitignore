@@ -1,0 +1,36 @@
+# Never commit original game files or local working data. The public repo
+# contains only the author's host code.
+work/
+rebuild/assets/
+rebuild/lib/
+rebuild/build/
+dist/
+*.jar
+*.class
+*.dll
+*.exe
+*.cab
+*.chm
+*.pwt
+*.wpg
+*.wt
+*.wwv
+*.wav
+
+# Build output / generated files
+rebuild/host/classes/
+snapshots/
+*.log
+
+# Local settings / runtime files
+pigpen.properties
+*.tmp
+*.bak
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
